@@ -1,0 +1,18 @@
+﻿POSTAL: Brain Damaged - Türkçe Yama v1.0
+
+KURULUM
+1. Zip dosyasının tamamını bir klasöre çıkar.
+2. Oyun kapalıyken KUR.bat dosyasına çift tıkla.
+3. Oyunu aç. Oyun artık Türkçe açılır.
+   Daha önce başka bir dil seçtiysen dil ayarından Türkçe yap.
+
+KALDIRMA
+Oyun kapalıyken KALDIR.bat dosyasına çift tıkla.
+
+NOTLAR
+- Yaklaşık 2 GB boş alan gerekir, orijinal dosyaların yedeği saklanır.
+- Yama, 21193832 numaralı Steam sürümü içindir. Farklı bir sürümde
+  kurulum durur ve hiçbir dosyayı değiştirmez.
+- Steam'de "Oyun dosyalarının bütünlüğünü doğrula" yapılırsa yama silinir,
+  KUR.bat dosyasını yeniden çalıştırman yeterli.
+- Kayıt dosyalarına dokunulmaz.
